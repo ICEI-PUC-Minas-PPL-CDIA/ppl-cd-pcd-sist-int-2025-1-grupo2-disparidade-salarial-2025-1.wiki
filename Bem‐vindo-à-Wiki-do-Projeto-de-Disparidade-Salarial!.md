@@ -1,5 +1,3 @@
-# Bem-vindo à Wiki do Projeto de Disparidade Salarial!
-
 Este espaço é dedicado a documentar o projeto **"Disparidade Salarial dos Profissionais de Dados no Brasil"**, desenvolvido como parte da disciplina de Projeto: Desenvolvimento de um Sistema de Ciência de Dados no curso de Ciência de Dados da PUC Minas.
 
 O objetivo principal deste projeto é investigar, compreender e modelar os fatores que influenciam a variação salarial entre profissionais de dados no Brasil, utilizando técnicas de Ciência de Dados e Machine Learning.
